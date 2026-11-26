@@ -1,5 +1,9 @@
 # Morning Briefing prompt — v10
 
+**Patched November 26, 2026** (at the user's request, after the Nov. 26 catch-up pass found fwbusinesspress.com serving an unrelated precious-metals IRA site) — one change:
+
+- **Fort Worth Business Press removed.** It's no longer in Step 2's "Texas/DFW regional outlets" list. Don't check fwbusinesspress.com or cite it.
+
 **Patched November 25, 2026** (at the user's request, after the Nov. 25 run's tracker entry never reached the repo and Blockspace hit its free-article limit) — two changes:
 
 - **Verify every written file on disk (new Step 7 check).** On Nov. 25 the tracker update was copied to the VM from a stale workspace copy with the same filename as the day before, so `trackers.astro` was silently rewritten with the previous day's content. Nothing errored, and only Marc's `git commit` output ("2 files changed" instead of 3) revealed it. Two fixes: (1) when building files outside the VM and copying them in, give each working copy a name unique to the run (for example `trackers-<YYYY-MM-DD>.astro`), never a name reused from an earlier run; (2) after writing, read each of the three files back from the VM and confirm today's content is actually there (see Step 7). A run whose read-back fails must rewrite the file and check again, and must say so in the final summary rather than report success.
@@ -154,7 +158,7 @@ In addition to search results, check these sources directly for today's dated it
 * National wire services & tech/business outlets (check for Texas-specific angles — skip anything not tied to a named Texas project or state-level policy): AP News, Reuters, CNBC, Yahoo News, Quartz, TechCrunch, Futurism, Ars Technica
 * Texas statewide outlets: Texas Tribune (above), Texas Standard (KUT/statewide public radio), Texas Scorecard
 * Texas regional outlets outside DFW (relevant when a story's project or policy fight has statewide bearing, e.g. ERCOT, PUC, or a major hyperscale build): Houston Chronicle energy desk, KVUE (Austin), Abilene Reporter, El Paso Times
-* Texas/DFW regional outlets: Dallas Morning News business/energy section, Fort Worth Star-Telegram, WFAA, NBC 5 DFW, CBS News Texas, Fox 4 News, KERA News, Dallas Business Journal, Fort Worth Business Press, Axios Dallas, Dallas Observer, Fort Worth Report
+* Texas/DFW regional outlets: Dallas Morning News business/energy section, Fort Worth Star-Telegram, WFAA, NBC 5 DFW, CBS News Texas, Fox 4 News, KERA News, Dallas Business Journal, Axios Dallas, Dallas Observer, Fort Worth Report
 * DFW hyperlocal/county outlets: Community Impact (per-city editions covering the DFW area), Denton Record-Chronicle, Waxahachie Daily Light (Ellis County), Cleburne Times-Review (Johnson County), Weatherford Democrat (Parker County), Hood County News, Wise County Messenger
 * Regulatory portals (Chrome-preferred; see above): PUC of Texas docket/interchange search, TCEQ commissioners' agenda and public notice pages
 
