@@ -168,7 +168,7 @@ if (briefingEntries.length > 0) {
             <ul>
               {recentBriefings.map((b) => (
                 <li>
-       search           <time datetime={b.dateStr}>{formatBriefingDate(b.date, "short")}</time>
+                  <time datetime={b.dateStr}>{formatBriefingDate(b.date, "short")}</time>
                   <a href={b.href}>{b.headline || `Morning Briefing — ${formatBriefingDate(b.date)}`}</a>
                 </li>
               ))}
