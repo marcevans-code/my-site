@@ -4,20 +4,20 @@
 #
 # Exact-path rules come first; splat (*) rules go last so Cloudflare can match
 # the simple ones faster.
-/category/technology/ /news 301
-/economic-impact-of-ai-data-centers-in-texas/ /posts/transforming-texas 301
+/category/technology/ /news/ 301
+/economic-impact-of-ai-data-centers-in-texas/ /posts/transforming-texas/ 301
 # Old WordPress-era URLs that Google still had in its index (Search Console
 # "Not found (404)" report, Oct 2026). Each points at the closest live page
 # so the search impressions they'd earned aren't thrown away.
-/latest-news/ /news 301
-/texas-ai-data-centers/ /trackers 301
-/texas-ai-data-centers-2026/ /trackers 301
-/how-ai-data-centers-are-transforming-texas/ /posts/transforming-texas 301
-/concerns/ /right-now 301
-/infrastructure-needs-for-ai-data-centers/ /posts/exploding-in-texas 301
-/category/infrastructure/ /news 301
+/latest-news/ /news/ 301
+/texas-ai-data-centers/ /posts/transforming-texas/ 301
+/texas-ai-data-centers-2026/ /posts/billion-dollar-boom/ 301
+/how-ai-data-centers-are-transforming-texas/ /posts/transforming-texas/ 301
+/concerns/ /posts/exploding-in-texas/ 301
+/infrastructure-needs-for-ai-data-centers/ /posts/exploding-in-texas/ 301
+/category/infrastructure/ /news/ 301
 /sitemap_index.xml /sitemap-index.xml 301
 # Splat rules last.
 # Community Blog retired — send any indexed/bookmarked links home instead of a 404.
 /blog/* / 301
-/category/* /news 301
+/category/* /news/ 301
