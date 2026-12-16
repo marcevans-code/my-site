@@ -1,7 +1,7 @@
 # Power Grab TX Project Rules
 
 ## Primary task
-Follow MORNING-BRIEFING-PROMPT-v9.md
+Follow MORNING-BRIEFING-PROMPT-v11.md
 for every morning briefing.
 
 ## Absolute restrictions
@@ -17,8 +17,10 @@ Only:
 1. Create today's scheduled-drafts markdown file.
 2. Create today's new Astro briefing.
 3. Prepend one entry to the trackers.astro entries array.
+4. Create today's scheduled-drafts subscriber summary
+   (subscriber-summary-<YYYY-MM-DD>.md).
 
-Only modify Layout.astro if the v9 prompt explicitly
+Only modify Layout.astro if the v11 prompt explicitly
 allows it and description support is missing.
 
 ## Research integrity
